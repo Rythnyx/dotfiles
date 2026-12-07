@@ -45,18 +45,19 @@
     {
       "attr_path": "eza",
       "broken": false,
-      "derivation": "/nix/store/vgnqdqmcgz862qbzwad11fyxyriypklw-eza-0.23.5.drv",
+      "derivation": "/nix/store/fcc1wibpz6m6rn0yf83kl9ygc014b2cz-eza-0.23.5.drv",
       "description": "Modern, maintained replacement for ls",
       "install_id": "eza",
       "license": "EUPL-1.2",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "eza-0.23.5",
       "pname": "eza",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.518673Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:49.947256Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -66,8 +67,8 @@
         "out"
       ],
       "outputs": {
-        "man": "/nix/store/fqkik571gcg6yp12prbg4hr3xayik2gn-eza-0.23.5-man",
-        "out": "/nix/store/m6r60kni38lp2lakimdf27pjcxrn59nz-eza-0.23.5"
+        "man": "/nix/store/63z8qv6xxwmc34iwlawfk2csgb4qzzdd-eza-0.23.5-man",
+        "out": "/nix/store/wr3ihjk8blyz3kbc1gy6qg8a2dwh5r4j-eza-0.23.5"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -76,18 +77,19 @@
     {
       "attr_path": "eza",
       "broken": false,
-      "derivation": "/nix/store/18jfxgnxarkh5cf7knakj9zrafg1l3a8-eza-0.23.5.drv",
+      "derivation": "/nix/store/2bg5g5s4k0czxsi08q9yfk8s9qfpz0l4-eza-0.23.5.drv",
       "description": "Modern, maintained replacement for ls",
       "install_id": "eza",
       "license": "EUPL-1.2",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "eza-0.23.5",
       "pname": "eza",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.306826Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.191234Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -97,8 +99,8 @@
         "out"
       ],
       "outputs": {
-        "man": "/nix/store/1am3p6ms2ccq4snc0pq3488dxld1hxs6-eza-0.23.5-man",
-        "out": "/nix/store/kj8j4ssybmw3c2vzrbjs79zh5khgyafk-eza-0.23.5"
+        "man": "/nix/store/qz9jhx2as2q5h6flhscxjfsf0ww1h4b0-eza-0.23.5-man",
+        "out": "/nix/store/r919z1m5w9m6qd6yv1xvph5454fmjpg6-eza-0.23.5"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -107,28 +109,28 @@
     {
       "attr_path": "gh",
       "broken": false,
-      "derivation": "/nix/store/y7zr6lxip30175hklr2qdn2m90ywbc6w-gh-2.105.0.drv",
+      "derivation": "/nix/store/7h28hc36yca8jj43rqs8z0apydkgk7p0-gh-2.106.0.drv",
       "description": "GitHub CLI tool",
       "install_id": "gh",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "gh-2.105.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "gh-2.106.0",
       "pname": "gh",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.544307Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:49.951574Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "2.105.0",
+      "version": "2.106.0",
       "outputs_to_install": [
-        "out",
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/2n1hbyyl4xrii9w6n94czapavlrmxaqw-gh-2.105.0"
+        "out": "/nix/store/04jsqp9qa8lnkyaa89d3bqbg3gzxhk0g-gh-2.106.0"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -137,29 +139,29 @@
     {
       "attr_path": "gh",
       "broken": false,
-      "derivation": "/nix/store/48mf2x3z1z7d2nc5rrp69wv4gw7biw17-gh-2.105.0.drv",
+      "derivation": "/nix/store/kdm7n61s7nd71s075mrcwj54hbgypm43-gh-2.106.0.drv",
       "description": "GitHub CLI tool",
       "install_id": "gh",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "gh-2.105.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "gh-2.106.0",
       "pname": "gh",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.312574Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.197698Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "2.105.0",
+      "version": "2.106.0",
       "outputs_to_install": [
-        "out",
         "out"
       ],
       "outputs": {
-        "debug": "/nix/store/vsqrsgih8qslq4vfl9s2hzsnq9bararq-gh-2.105.0-debug",
-        "out": "/nix/store/848yrqribzhfjyaws9g7z7x0kdr8qf1j-gh-2.105.0"
+        "debug": "/nix/store/87k070yvqmhdq68b8ca8bg3bljfa8mrq-gh-2.106.0-debug",
+        "out": "/nix/store/jnzbh8yzfax2yzy8r2lrklr8m4qzc1y8-gh-2.106.0"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -168,18 +170,19 @@
     {
       "attr_path": "git-lfs",
       "broken": false,
-      "derivation": "/nix/store/7pqn6953bzc64wldka7rjg8kpwjkymbn-git-lfs-3.8.1.drv",
+      "derivation": "/nix/store/icjazsk8ria294hw207c62yhbm540y9h-git-lfs-3.8.1.drv",
       "description": "Git extension for versioning large files",
       "install_id": "git-lfs",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "git-lfs-3.8.1",
       "pname": "git-lfs",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.544949Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:49.952225Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -188,7 +191,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/mrkpcixc92h2nsca76yxa4d46g7xwmjp-git-lfs-3.8.1"
+        "out": "/nix/store/i9f3f0xvcsckrzylsap6arkj1kykd5pl-git-lfs-3.8.1"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -197,18 +200,19 @@
     {
       "attr_path": "git-lfs",
       "broken": false,
-      "derivation": "/nix/store/v9ry3q0xbi1bxz137w08ga0mhvxqn8wl-git-lfs-3.8.1.drv",
+      "derivation": "/nix/store/0wknhxcgwq1z5fd8pwp2spy6ndrxzja0-git-lfs-3.8.1.drv",
       "description": "Git extension for versioning large files",
       "install_id": "git-lfs",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "git-lfs-3.8.1",
       "pname": "git-lfs",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.313434Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.198603Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -217,7 +221,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/6y7vd5kbsxvfxh622lmmip6gwjaf0m11-git-lfs-3.8.1"
+        "out": "/nix/store/j8mj01kx28hnm9zm44addcp9r5k3fvng-git-lfs-3.8.1"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -226,18 +230,19 @@
     {
       "attr_path": "neovim",
       "broken": false,
-      "derivation": "/nix/store/z8c4afrs30c8z9cy1917gxbxdfa6h4p1-neovim-0.12.6.drv",
+      "derivation": "/nix/store/ql1218j3iimadmfbcynvpqng9aim1akr-neovim-0.12.6.drv",
       "description": "Vim text editor fork focused on extensibility and agility",
       "install_id": "neovim",
       "license": "[ Apache-2.0, Vim ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "neovim-0.12.6",
       "pname": "neovim",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.678289Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.109986Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -246,7 +251,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/n8dsyhih09s2y0s9imvagfkzz7fsaniy-neovim-0.12.6"
+        "out": "/nix/store/jrrxk7x4kl7bc9qrm2icmwrl4zz68xah-neovim-0.12.6"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -255,18 +260,19 @@
     {
       "attr_path": "neovim",
       "broken": false,
-      "derivation": "/nix/store/w0xlaqisfn24rx1n8q5arj0v7c780lm9-neovim-0.12.6.drv",
+      "derivation": "/nix/store/q8far7i6nnzi3gc4civfyahpmy8njmjm-neovim-0.12.6.drv",
       "description": "Vim text editor fork focused on extensibility and agility",
       "install_id": "neovim",
       "license": "[ Apache-2.0, Vim ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "neovim-0.12.6",
       "pname": "neovim",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.537272Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.478274Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -275,7 +281,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/hdcrwfgw1fbrmsxpymh0rvkl1wh3ns9p-neovim-0.12.6"
+        "out": "/nix/store/dh0vpp7dwnfaks8xdyw79bmlvlxbgld4-neovim-0.12.6"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -284,27 +290,28 @@
     {
       "attr_path": "oh-my-posh",
       "broken": false,
-      "derivation": "/nix/store/3mb642wqnprb8w0zqbk72kzn70i98gn7-oh-my-posh-32.0.0.drv",
+      "derivation": "/nix/store/sdjp2hwv0fhdiv954h1xn62kb73bb0y5-oh-my-posh-33.4.1.drv",
       "description": "Prompt theme engine for any shell",
       "install_id": "oh-my-posh",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "oh-my-posh-32.0.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "oh-my-posh-33.4.1",
       "pname": "oh-my-posh",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.703431Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.123890Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "32.0.0",
+      "version": "33.4.1",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/8zqxg2yf3nxk023rx7i7fxsglmlchpl9-oh-my-posh-32.0.0"
+        "out": "/nix/store/j02xclj321xcyz4pbj5db248i9cxn5fd-oh-my-posh-33.4.1"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -313,27 +320,28 @@
     {
       "attr_path": "oh-my-posh",
       "broken": false,
-      "derivation": "/nix/store/nw7pgyzmbipx2i09d2nvxbajyjji690w-oh-my-posh-32.0.0.drv",
+      "derivation": "/nix/store/7kasbv3dq26817q5jmzigi7m8awy104h-oh-my-posh-33.4.1.drv",
       "description": "Prompt theme engine for any shell",
       "install_id": "oh-my-posh",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "oh-my-posh-32.0.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "oh-my-posh-33.4.1",
       "pname": "oh-my-posh",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.553765Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.498142Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "32.0.0",
+      "version": "33.4.1",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/ya2nkw0b5yi69x5ppks8smqsn0sg7lix-oh-my-posh-32.0.0"
+        "out": "/nix/store/ngnjdiympxj6mvbqrp24p1fq62krgrh3-oh-my-posh-33.4.1"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -342,18 +350,19 @@
     {
       "attr_path": "openssl",
       "broken": false,
-      "derivation": "/nix/store/q4f0x8ssnfx1qx1dpa8kzyiix1ac3fgq-openssl-3.5.9.drv",
+      "derivation": "/nix/store/4k4ixd5fnyyd75zi9v055fdlsqibchhi-openssl-3.5.9.drv",
       "description": "Cryptographic library that implements the SSL and TLS protocols",
       "install_id": "openssl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "openssl-3.5.9",
       "pname": "openssl",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.704599Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.132770Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -364,11 +373,11 @@
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/vmxx2v8z28p1m8fc5mfj2rg23cfmfp9a-openssl-3.5.9-bin",
-        "dev": "/nix/store/ckyrappyk5ap81c6ci1zcpcazdp7zwbq-openssl-3.5.9-dev",
-        "doc": "/nix/store/50fl04f3lh9j9fjy4kj88nkvmjc7qhl6-openssl-3.5.9-doc",
-        "man": "/nix/store/lk09hnchvprchzz4iwsg4072ak41kzvj-openssl-3.5.9-man",
-        "out": "/nix/store/bm84yg0c8y8z0in61ywbxb0r3kcv2s7p-openssl-3.5.9"
+        "bin": "/nix/store/s75i5sazpi207i7gprkw7kgg23cvcv4j-openssl-3.5.9-bin",
+        "dev": "/nix/store/q1i7iylmla7b1j0rkp79p32h92367fdb-openssl-3.5.9-dev",
+        "doc": "/nix/store/in9j5dwslxlcm1a6g9i8vi48yn1mxwgd-openssl-3.5.9-doc",
+        "man": "/nix/store/i7lba6nlir3ajfhqmdnybawycmyfbi0j-openssl-3.5.9-man",
+        "out": "/nix/store/8sh2j70ar1al4spynnxca7mg03w9b3fc-openssl-3.5.9"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -377,18 +386,19 @@
     {
       "attr_path": "openssl",
       "broken": false,
-      "derivation": "/nix/store/ii2hfjhga2cqv524s7h6c5kn01c7yxxk-openssl-3.5.9.drv",
+      "derivation": "/nix/store/mafa0ybl3mijd8a1sclhglknkcqb4749-openssl-3.5.9.drv",
       "description": "Cryptographic library that implements the SSL and TLS protocols",
       "install_id": "openssl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "openssl-3.5.9",
       "pname": "openssl",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.555596Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.503960Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -396,16 +406,15 @@
       "outputs_to_install": [
         "bin",
         "bin",
-        "bin",
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/k3ka1sknly3p6lix54gjfayqqyfxsgl3-openssl-3.5.9-bin",
-        "debug": "/nix/store/k12v0pg2s69ywnqkkaia0i0vzpax2k66-openssl-3.5.9-debug",
-        "dev": "/nix/store/8xjxipkd0crzb8fg0w5al4f5ixaywmnp-openssl-3.5.9-dev",
-        "doc": "/nix/store/a5pajkdb3cc1si9sj7461hxsd5ng3id9-openssl-3.5.9-doc",
-        "man": "/nix/store/hlwmbbgpzn3zvd4wfqyhwy07wm499srv-openssl-3.5.9-man",
-        "out": "/nix/store/fnf24f2z4n30ixsjv6vyhikylj7czx0m-openssl-3.5.9"
+        "bin": "/nix/store/xpf42mfw0y0x2rb76rbq36krphpdz954-openssl-3.5.9-bin",
+        "debug": "/nix/store/lvhjv4i739had0ibswvl34cziba7a4r6-openssl-3.5.9-debug",
+        "dev": "/nix/store/hc1vzq8xrwkg952y87jcj4jvmrji21fv-openssl-3.5.9-dev",
+        "doc": "/nix/store/r50blh96sz7wxn87bklsp27ydfzh9iiq-openssl-3.5.9-doc",
+        "man": "/nix/store/3rc8d58dsvhjcacs4ycryk7cgq8fjy3w-openssl-3.5.9-man",
+        "out": "/nix/store/39xal23hc5zb3w1m40d7kjz1z4sdpdnp-openssl-3.5.9"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -414,28 +423,28 @@
     {
       "attr_path": "ripgrep",
       "broken": false,
-      "derivation": "/nix/store/bfy827j772p30nn94inw7yp3bz3yr5xx-ripgrep-15.2.0.drv",
+      "derivation": "/nix/store/ics00cm70ss29jbj0gmjwq515vz9pwin-ripgrep-16.0.0.drv",
       "description": "Utility that combines the usability of The Silver Searcher with the raw speed of grep",
       "install_id": "ripgrep",
       "license": "[ Unlicense, MIT ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "ripgrep-15.2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "ripgrep-16.0.0",
       "pname": "ripgrep",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.907375Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.270742Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "15.2.0",
+      "version": "16.0.0",
       "outputs_to_install": [
-        "out",
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/gaq30i78mjd4ib5cm7y423h101p500v1-ripgrep-15.2.0"
+        "out": "/nix/store/w1yhvh7x632757a7mcmr6j0qfsk0az6f-ripgrep-16.0.0"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -444,28 +453,28 @@
     {
       "attr_path": "ripgrep",
       "broken": false,
-      "derivation": "/nix/store/p77fn0rxjdvkh7m4005q0vcsrpq16r1w-ripgrep-15.2.0.drv",
+      "derivation": "/nix/store/xlqidqajd8qhhj2rcvjw2p7hmbb4d9rz-ripgrep-16.0.0.drv",
       "description": "Utility that combines the usability of The Silver Searcher with the raw speed of grep",
       "install_id": "ripgrep",
       "license": "[ Unlicense, MIT ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "ripgrep-15.2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "ripgrep-16.0.0",
       "pname": "ripgrep",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.681650Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.630239Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
-      "version": "15.2.0",
+      "version": "16.0.0",
       "outputs_to_install": [
-        "out",
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/76bbldfx3g88jxaqjakksgc5mvl1c3kb-ripgrep-15.2.0"
+        "out": "/nix/store/pli3jk1nk2ah4nci0yp84q2lfks18cwr-ripgrep-16.0.0"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -474,18 +483,19 @@
     {
       "attr_path": "tree-sitter",
       "broken": false,
-      "derivation": "/nix/store/01al2qz5maa19wf3jwr1s40jpkg6ff7d-tree-sitter-0.27.1.drv",
+      "derivation": "/nix/store/i8716nsjdnc82xal1dxm1gdr5aihazqh-tree-sitter-0.27.1.drv",
       "description": "Parser generator tool and an incremental parsing library",
       "install_id": "tree-sitter",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "tree-sitter-0.27.1",
       "pname": "tree-sitter",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:30.982802Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.339326Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -494,9 +504,9 @@
         "out"
       ],
       "outputs": {
-        "dev": "/nix/store/kd8ypwii1q3nggplv4vqp9xvqln4h7h9-tree-sitter-0.27.1-dev",
-        "lib": "/nix/store/jizssgvfkimk3v6b3igq52d97piqhc37-tree-sitter-0.27.1-lib",
-        "out": "/nix/store/1ykm4y7a86gy97z7gvnddp2wy49bsrs5-tree-sitter-0.27.1"
+        "dev": "/nix/store/sfym9nx26v0giq92gsdygflj1pfrf2za-tree-sitter-0.27.1-dev",
+        "lib": "/nix/store/1pbzsh7a967ckh0v023ll0c0xlgh9kg2-tree-sitter-0.27.1-lib",
+        "out": "/nix/store/ra2wijh037i1z133kj52ph53jby9zrr8-tree-sitter-0.27.1"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -505,18 +515,19 @@
     {
       "attr_path": "tree-sitter",
       "broken": false,
-      "derivation": "/nix/store/xw9jm90lyqfb1xy94sz4jkxkrzskjfxm-tree-sitter-0.27.1.drv",
+      "derivation": "/nix/store/vjzwwvg0dbj91z38pbg19rxjvai87f02-tree-sitter-0.27.1.drv",
       "description": "Parser generator tool and an incremental parsing library",
       "install_id": "tree-sitter",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "tree-sitter-0.27.1",
       "pname": "tree-sitter",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.759358Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.726436Z",
       "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -525,9 +536,9 @@
         "out"
       ],
       "outputs": {
-        "dev": "/nix/store/g60f0j7d1hjd35cd9srb2a56yjiz6ph6-tree-sitter-0.27.1-dev",
-        "lib": "/nix/store/fpdl1qd2s0slzpp8gjda3rz6wjbgj6wx-tree-sitter-0.27.1-lib",
-        "out": "/nix/store/4n62fxs2mkbfzc96xxfdjswqqricq1rv-tree-sitter-0.27.1"
+        "dev": "/nix/store/xlnmqn3n4yblnxw6prhf0k6z5r5nas0y-tree-sitter-0.27.1-dev",
+        "lib": "/nix/store/qlmaf1wym2fgap1l0lpr4h1cm5wj4qy5-tree-sitter-0.27.1-lib",
+        "out": "/nix/store/qc7zar4697z4qhyvpya1z82hr4sg1ixj-tree-sitter-0.27.1"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -536,18 +547,49 @@
     {
       "attr_path": "utf8proc",
       "broken": false,
-      "derivation": "/nix/store/n8w64n7fy4c7m9k01v4fgqzn3dgx21kf-utf8proc-2.12.0.drv",
+      "derivation": "/nix/store/xzkdrl7vx1rq860258s29flvbx3s3r0v-utf8proc-2.12.0.drv",
       "description": "Clean C library for processing UTF-8 Unicode data",
       "install_id": "utf8proc",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
       "name": "utf8proc-2.12.0",
       "pname": "utf8proc",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T05:47:31.013925Z",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T05:47:50.373119Z",
       "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "2.12.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/ca0w41kyvkmymj57c3n8amf2m0vxg11y-utf8proc-2.12.0"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "utf8proc",
+      "broken": false,
+      "derivation": "/nix/store/74wba28382c5a2a5bf5z3wwzj2qlpqqc-utf8proc-2.12.0.drv",
+      "description": "Clean C library for processing UTF-8 Unicode data",
+      "install_id": "utf8proc",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "name": "utf8proc-2.12.0",
+      "pname": "utf8proc",
+      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "rev_count": 1133805,
+      "rev_date": "2026-12-01T01:18:00Z",
+      "scrape_date": "2026-12-03T06:15:07.755250Z",
+      "stabilities": [
+        "staging",
         "unstable"
       ],
       "unfree": false,
@@ -557,38 +599,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/cc6rvm0aib9jhrql70yxdj0ic8i5l9dw-utf8proc-2.12.0"
-      },
-      "system": "aarch64-darwin",
-      "group": "toplevel",
-      "priority": 5
-    },
-    {
-      "attr_path": "utf8proc",
-      "broken": false,
-      "derivation": "/nix/store/whl7j671j8bv7b9qwm86gm411lk3m1q1-utf8proc-2.12.0.drv",
-      "description": "Clean C library for processing UTF-8 Unicode data",
-      "install_id": "utf8proc",
-      "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "name": "utf8proc-2.12.0",
-      "pname": "utf8proc",
-      "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-      "rev_count": 1125864,
-      "rev_date": "2026-11-21T04:16:29Z",
-      "scrape_date": "2026-11-22T06:13:34.788519Z",
-      "stabilities": [
-        "unstable"
-      ],
-      "unfree": false,
-      "version": "2.12.0",
-      "outputs_to_install": [
-        "out",
-        "out",
-        "out"
-      ],
-      "outputs": {
-        "out": "/nix/store/x64yji28c8zvrayvj71c2q3dmpj567l1-utf8proc-2.12.0"
+        "out": "/nix/store/i1l5g0bl3q3xyrka8jmpfsv0q1xwcm39-utf8proc-2.12.0"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
