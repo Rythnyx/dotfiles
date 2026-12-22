@@ -8,6 +8,9 @@ alias c-dots="cd ~/Developer/dotfiles/"
 alias v="vi"
 alias vi="vim"
 
+# Clean up old flox/nix files (defined in flox-cleanup.zsh)
+alias fclean="flox-cleanup"
+
 # Env dependent aliases
 
 ## Flox reliant aliases
