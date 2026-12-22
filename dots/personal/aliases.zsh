@@ -14,7 +14,15 @@ alias vi="vim"
 ### Use eza for ls instead
 if command -v eza >/dev/null 2>&1
 then
-  alias ls="eza --icons --grid --classify --colour=auto --sort=type --group-directories-first --header --modified --created --git --binary --group"
+  # Only at a terminal: without one, eza waits for file names on its input and never finishes.
+  unalias ls 2>/dev/null
+  function ls {
+    if [[ -t 0 && -t 1 ]]; then
+      eza --icons --grid --classify --colour=auto --sort=type --group-directories-first --header --modified --created --git --binary --group "$@"
+    else
+      command ls "$@"
+    fi
+  }
 fi
 
 if command -v rg >/dev/null 2>&1
